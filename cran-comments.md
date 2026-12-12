@@ -1,10 +1,24 @@
-## New submission
+## Resubmission
+
+This is a resubmission of a new package. Both points of the review of
+2026-12-12 are addressed in the Description field:
+
+* Single quotes: removed around the acronyms BLAS and LAPACK. The only quoted
+  names left in Title and Description are 'PRIMME' (the bundled library) and
+  'linop' (the R package that uses this one).
+* References: years are now in parentheses, as in Stathopoulos and McCombs
+  (2010) <doi:10.1145/1731022.1731031> and Wu, Romero and Stathopoulos (2017)
+  <doi:10.1137/16M1082214>.
+
+Nothing else in the package changed, so the version stays 0.1.0.
+
+## About the package
 
 linop.primme vendors the 'PRIMME' eigensolver library (BSD 3-clause,
 College of William & Mary) in `src/primme/`. Its copyright holders and authors
 are in `Authors@R`, and `inst/COPYRIGHTS` lists them together with the
 local changes to the 'PRIMME' sources. 'PRIMME' is linked against R's own
-'BLAS' and 'LAPACK'; `zhegv`, which R's 'LAPACK' does not include, is
+BLAS and LAPACK; `zhegv`, which R's LAPACK does not include, is
 implemented in `src/lapack_ext.c` from routines R does ship.
 
 The package is the compiled engine for the 'linop' package (to be submitted
