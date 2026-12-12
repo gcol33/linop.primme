@@ -37,6 +37,14 @@ after this one), which will list it in Suggests.
 
 ## Test environments
 
+This resubmission:
+
+* win-builder, R-devel (2026-12-10 r91053 ucrt): 1 NOTE (above), check time 147 s
+* local Windows 11, R-devel (2026-11-17 r90926): `R CMD check --as-cran`, 1 NOTE
+  (new submission)
+
+First submission (same code):
+
 * win-builder, R-devel (2026-11-16 r90914 ucrt): 1 NOTE (above), check time 89 s
 * win-builder, R 4.6.2 (2026-10-29 ucrt): 1 NOTE (above), check time 42 s
 * local Windows 11, R 4.6.0: `R CMD check --as-cran`, 1 NOTE (new submission)
